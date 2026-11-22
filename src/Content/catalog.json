@@ -1,0 +1,203 @@
+{
+  "brand": "Rosalinda",
+  "contactMode": "whatsapp",
+  "phone": "96178953214",
+  "displayPhone": "+961 78 953 214",
+  "instagram": "https://www.instagram.com/rosalinda_lb/",
+  "hours": "Confirm visiting and fitting times directly with Rosalinda",
+  "hero": "/images/photo-72614164873f61e5.jpg",
+  "story": "/images/photo-eb4e25772a054b5f.jpg",
+  "galleryImages": [
+    "/images/photo-eb4e25772a054b5f.jpg",
+    "/images/photo-6d6612d03f7f70ac.jpg",
+    "/images/photo-c3c73e2acb5760a3.jpg",
+    "/images/photo-e55fbc9a3609e3b1.jpg",
+    "/images/photo-28a114be33af0e54.jpg",
+    "/images/photo-72614164873f61e5.jpg",
+    "/images/photo-babc7b0295f2481c.jpg",
+    "/images/photo-4aaf6f723fe54fea.jpg",
+    "/images/photo-facd670d7d274c30.jpg",
+    "/images/photo-69001258a9fd8f89.jpg",
+    "/images/photo-60b84fac7aa0f07f.jpg",
+    "/images/photo-cbed4341fe265dd2.jpg"
+  ],
+  "products": [
+    {
+      "id": "pink-bow-occasion-dress",
+      "name": "Pink Bow Occasion Dress",
+      "collection": "Party dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pink sleeveless occasion dress shown from the back with a large bow at the waist. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-eb4e25772a054b5f.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/Df4IXdPABKc/"
+    },
+    {
+      "id": "lilac-ruffled-dress",
+      "name": "Lilac Ruffled Dress",
+      "collection": "Party dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A lilac dress with short ruffled sleeves, small dot-like details and layered ruffles near the hem. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-6d6612d03f7f70ac.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DfprmqSg8cz/"
+    },
+    {
+      "id": "floral-applique-light-dress",
+      "name": "Floral Detail Light Dress",
+      "collection": "Little celebrations",
+      "audience": "The edit",
+      "family": "",
+      "description": "A short pale dress with pink floral-looking appliqué details around the neckline and skirt. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-c3c73e2acb5760a3.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DfeufQmAI9g/"
+    },
+    {
+      "id": "blush-bow-short-dress",
+      "name": "Blush Bow Short Dress",
+      "collection": "Little celebrations",
+      "audience": "The edit",
+      "family": "",
+      "description": "A blush sleeveless short dress with a flared skirt and a bow detail at one shoulder. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-e55fbc9a3609e3b1.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DfSvNjvg949/"
+    },
+    {
+      "id": "blue-princess-gown",
+      "name": "Blue Princess Gown",
+      "collection": "Occasion gowns",
+      "audience": "The edit",
+      "family": "",
+      "description": "A bright pale-blue full-skirted gown with puff sleeves and a sparkling-looking patterned surface. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-28a114be33af0e54.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DfK8-H4A2dS/"
+    },
+    {
+      "id": "white-bow-occasion-dress",
+      "name": "White Bow Occasion Dress",
+      "collection": "Occasion gowns",
+      "audience": "The edit",
+      "family": "",
+      "description": "A white off-shoulder occasion dress with a layered full skirt and a prominent bow at the waist. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-72614164873f61e5.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/De069XSAHa4/"
+    },
+    {
+      "id": "floral-white-party-dress",
+      "name": "Floral White Party Dress",
+      "collection": "Party dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A white short occasion dress with floral-coloured detailing on the bodice and skirt. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-babc7b0295f2481c.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/Derwbu3sllE/"
+    },
+    {
+      "id": "white-sparkling-gown",
+      "name": "White Sparkling Gown",
+      "collection": "Occasion gowns",
+      "audience": "The edit",
+      "family": "",
+      "description": "A white full-length gown with a fitted bodice, light short sleeves and a sparkling-looking skirt. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-4aaf6f723fe54fea.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DeJBxOhg2Rg/"
+    },
+    {
+      "id": "lavender-floral-dress",
+      "name": "Lavender Floral Dress",
+      "collection": "Party dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A short lavender-toned dress with a dense floral-looking pattern and ruffled shoulder details. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-facd670d7d274c30.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/Ddsy5DcArOs/"
+    },
+    {
+      "id": "black-floral-party-dress",
+      "name": "Black Floral Party Dress",
+      "collection": "Party dresses",
+      "audience": "The edit",
+      "family": "",
+      "description": "A black short occasion dress with ruffled sleeves and light floral-looking details across the skirt. Ask Rosalinda to confirm the design, measurements, current price and sale or rental availability for your event date. Photos do not establish stock, a reserved date, an included accessory or a completed booking.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with boutique"
+      ],
+      "images": [
+        "/images/photo-69001258a9fd8f89.jpg"
+      ],
+      "source": "https://www.instagram.com/rosalinda_lb/reel/DdmV0wiA821/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Visit Rosalinda — confirm fitting arrangements",
+      "mapUrl": "https://maps.app.goo.gl/o7rBaXQjA2RfyXph9"
+    }
+  ]
+}
